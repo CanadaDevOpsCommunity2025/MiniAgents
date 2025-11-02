@@ -1,7 +1,7 @@
-# MinyAgents-BitsnotBytes
+# MiniAgents
 Canada DevOps Community of Practice - Toronto Hackathon Series - Team 14 
 
-Project Name - MinyAgents | BitsnotBytes
+Project Name - MiniAgents
 Team Mentor -
 
 Participant Names - 
